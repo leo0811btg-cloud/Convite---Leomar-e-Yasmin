@@ -1,0 +1,5 @@
+{
+  "name": "Canva Embed Viewer",
+  "description": "A simple and elegant web application to display an embedded Canva design.",
+  "requestFramePermissions": []
+}
